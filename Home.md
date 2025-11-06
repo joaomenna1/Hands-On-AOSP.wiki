@@ -11,7 +11,7 @@ Nesta secao ficaram alocadas as informacoes das tarefas realizadas por esta equi
 
 ### Atividade 2.1 - Encontre a estrutura que guarda as opções de desbloqueio disponíveis
 
-### Atividade 3,0 - Multiplas telas de configuração
+### Atividade 3.0 - Multiplas telas de configuração
 
 
 
