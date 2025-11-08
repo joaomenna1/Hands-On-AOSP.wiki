@@ -1,1 +1,1 @@
-Welcome to the Hands-On-AOSP wiki!
+Relatório das Atividades ⚔️ Nesta secao ficaram alocadas as informacoes das tarefas realizadas por esta equipe
