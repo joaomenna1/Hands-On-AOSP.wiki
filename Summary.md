@@ -1,7 +1,3 @@
-#Welcome to the Hands-On-AOSP wiki!
-
-## Relatório das Atividades ⚔️ Nesta secao ficaram alocadas as informacoes das tarefas realizadas por esta equipe 
-
 ### Task 1.1 - Encontrar o código fonte da tela de desbloqueio
 ### Task 1.2 - Encontre o codigo fonte da tela de configurações de desbloqueio 
 ### Task 2.0 - Encontre o código fonte que controla a tela de configurações do desbloqueio por padrão 
