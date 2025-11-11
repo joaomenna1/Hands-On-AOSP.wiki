@@ -1,29 +1,37 @@
-<html><head></head><body><pre><code class="language-markdown"># Funcionamento do Grid 3x3 e Verificação do Padrão no Android
-
-## 1. Onde o grid 3x3 é definido
-
-- **Classe:** `LockPatternView`  
-- **Arquivo:** `frameworks/base/core/java/com/android/internal/widget/LockPatternView.java`  
-
-O grid 3×3 é representado pela classe interna `LockPatternView.Cell`.  
-Cada célula contém coordenadas (`row`, `column`) e há 9 células (3×3).  
-Essa view é responsável por desenhar o padrão, registrar os toques e manter a lista de células selecionadas.
-
-## 2. Onde o padrão desenhado é detectado
-
-- **Callback:** `onPatternDetected(List&lt;LockPatternView.Cell&gt; pattern)`  
-- **Classe típica:** `KeyguardPatternView`  
-
-Esse método é chamado quando o usuário termina de desenhar o padrão.  
-Ele envia a lista de células (`List&lt;Cell&gt;`) para ser validada pelo sistema.
-
-## 3. Onde o padrão é comparado com o salvo
-
-- **Classe:** `LockPatternUtils`  
-- **Método principal:**
-
-```java
-return getLockSettings().checkPattern(patternToString(pattern), userId);
+<html><head></head><body><h1>Funcionamento do Grid 3x3 e Verificação do Padrão no Android</h1>
+<h2>1. Onde o grid 3x3 é definido</h2>
+<ul>
+<li>
+<p><strong>Classe:</strong> <code inline="">LockPatternView</code></p>
+</li>
+<li>
+<p><strong>Arquivo:</strong> <code inline="">frameworks/base/core/java/com/android/internal/widget/LockPatternView.java</code></p>
+</li>
+</ul>
+<p>O grid 3×3 é representado pela classe interna <code inline="">LockPatternView.Cell</code>.<br>
+Cada célula contém coordenadas (<code inline="">row</code>, <code inline="">column</code>) e há 9 células (3×3).<br>
+Essa view é responsável por desenhar o padrão, registrar os toques e manter a lista de células selecionadas.</p>
+<h2>2. Onde o padrão desenhado é detectado</h2>
+<ul>
+<li>
+<p><strong>Callback:</strong> <code inline="">onPatternDetected(List&lt;LockPatternView.Cell&gt; pattern)</code></p>
+</li>
+<li>
+<p><strong>Classe típica:</strong> <code inline="">KeyguardPatternView</code></p>
+</li>
+</ul>
+<p>Esse método é chamado quando o usuário termina de desenhar o padrão.<br>
+Ele envia a lista de células (<code inline="">List&lt;Cell&gt;</code>) para ser validada pelo sistema.</p>
+<h2>3. Onde o padrão é comparado com o salvo</h2>
+<ul>
+<li>
+<p><strong>Classe:</strong> <code inline="">LockPatternUtils</code></p>
+</li>
+<li>
+<p><strong>Método principal:</strong></p>
+</li>
+</ul>
+<pre><code class="language-java">return getLockSettings().checkPattern(patternToString(pattern), userId);
 </code></pre>
 <p>O método converte o padrão desenhado em uma string (ou hash) e envia essa representação ao serviço do sistema <code inline="">LockSettingsService</code>, responsável por verificar se o padrão coincide com o armazenado.</p>
 <h2>4. Onde a verificação real acontece</h2>
@@ -52,5 +60,4 @@ Etapa | Classe / Método | Descrição
 <h2>6. Conclusão</h2>
 <p>O grid 3×3 é desenhado e manipulado pela classe <code inline="">LockPatternView</code>.<br>
 Quando o usuário termina o desenho, a sequência de células é enviada para <code inline="">LockPatternUtils</code>, que converte o padrão e o transmite ao <code inline="">LockSettingsService</code>.<br>
-Nesse serviço, ocorre a comparação real entre o padrão informado e o padrão armazenado, determinando se o desbloqueio será aceito ou rejeitado.</p>
-<pre><code></code></pre></body></html>
+Nesse serviço, ocorre a comparação real entre o padrão informado e o padrão armazenado, determinando se o desbloqueio será aceito ou rejeitado.</p></body></html>
