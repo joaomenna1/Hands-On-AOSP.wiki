@@ -1,6 +1,5 @@
-<html><head></head><body><p>Claro — aqui está o mesmo resumo, <strong>sem emojis</strong> e em Markdown puro:</p>
-<hr>
-<h2>Resumo — Funcionamento do Grid 3×3 e Verificação do Padrão no Android</h2>
+<html><head></head><body>
+
 <h3>1. Onde o grid 3×3 é definido</h3>
 <ul>
 <li>
